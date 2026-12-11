@@ -1,0 +1,6 @@
+{
+  "name": "AssetFlow",
+  "description": "Enterprise Fixed Asset, Maintenance, Depreciation & Lifecycle Management Platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
